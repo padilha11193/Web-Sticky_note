@@ -1,1 +1,60 @@
-/* Inserir informações assim que acessar o computador pessoal. */
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskBoard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="container">
+
+        <header>
+            <h1>TaskBoard, seu quadro de notas digital.</h1>
+            <nav>
+                <ul>
+                    <li><button type="button">Quadro 1</button></li>
+                    <li><button type="button">+</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <aside>
+                <p>LISTA DE OPÇÕES DE FERRAMENTA</p>
+            </aside>
+
+            <section>
+                <p>QUADRO PARA FIXAR NOTAS</p>
+                <button type="button" id="btn_abrir_modal">+</button>
+
+                <dialog id="modal_criar_nota">
+                    <form id="criacao_nota" method="dialog">
+                        <fieldset>
+                            <label for="titulo_nota">Qual será o título desta nota?</label>
+                            <input type="text" id="titulo_nota" name="nome_nota" placeholder="Ex: Minha primeira nota" required>
+
+                            <label for="tipo_nota">Que tipo de nota deseja criar?</label>
+                            <select id="tipo_nota" name="selecao_tipo" required>
+                                <option value="" disabled selected>Selecione...</option>
+                                <option value="texto">Caixa de texto</option>
+                                <option value="checkbox">Lista de afazeres</option>
+                                <option value="imagem">Imagem</option>
+                            </select>
+
+                            <label for="conteudo_nota">Conteúdo da nota</label>
+                            <textarea id="conteudo_nota" name="conteudo_nota"></textarea>
+                            
+                            <button type="button" id="cancelar_nota">Cancelar</button>
+                            <button type="submit" id="btn_criar_nota">Criar nota</button>
+                        </fieldset>
+                    </form>
+                </dialog>
+            </section>
+
+        </main>
+    </div>
+    
+</body>
+</html>

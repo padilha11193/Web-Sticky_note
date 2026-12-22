@@ -1,1 +1,40 @@
-/* Acrescentar configurações de personalização da página ao acessar computador pessoal. */
+#container {
+    background-color: aliceblue;
+    border: 1px solid black;
+    margin: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content:space-around;
+
+    list-style: none;
+}
+
+nav ul button {
+    border: 1px solid red;
+
+    width: 100%;
+
+}
+
+nav ul li {
+    font-style: none;
+}
+
+main {
+    border: 1px solid black;
+
+    display: flex;
+    gap: 10px;
+}
+
+aside {
+    border: 1px solid black;
+
+    width: 300px;
+}
+
+/* ===============================================
+   JANELA MODAL DE CRIAÇÃO DE NOTAS
+   =============================================== */
